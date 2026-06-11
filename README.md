@@ -1,0 +1,1 @@
+Husu Pro Assets
